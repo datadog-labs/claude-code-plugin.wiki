@@ -1,3 +1,17 @@
+# Overview
+
+The **Datadog plugin for Claude Code** connects the Claude Code agent to your Datadog organization through a preconfigured Datadog MCP server. Once it's installed, you can query logs, metrics, traces, dashboards, and more in the Claude Code chat.
+
+This guide explains how to install and configure the plugin.
+
+# Prerequisites
+
+- A Datadog account with the [required permissions](https://docs.datadoghq.com/mcp_server/setup/?tab=claudecode#required-permissions)
+- Claude Code installed
+
+# Installation
+
+## Step 1 - Install the plugin
 
 <img width="1215" height="261" alt="image" src="https://github.com/user-attachments/assets/a4bd56ec-91b2-4d75-8cb4-b8c40427b27d" />
 
