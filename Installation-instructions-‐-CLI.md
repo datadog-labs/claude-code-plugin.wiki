@@ -1,8 +1,8 @@
 # Overview
 
-The **Datadog plugin for Claude Code** connects the Claude Code agent to your Datadog organization through a preconfigured Datadog MCP server. Once it's installed, you can query logs, metrics, traces, dashboards, and more in the Antigravity chat.
+The **Datadog plugin for Claude Code** connects the Claude Code agent to your Datadog organization through a preconfigured Datadog MCP server. Once it's installed, you can query logs, metrics, traces, dashboards, and more in the Claude Code chat.
 
-This guide explains how to install and configure the plugin, check that it works, and fix common problems.
+This guide explains how to install and configure the plugin.
 
 # Prerequisites
 
