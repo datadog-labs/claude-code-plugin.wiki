@@ -10,3 +10,11 @@ This guide explains how to install and configure the plugin, check that it works
 - Claude Code installed
 
 # Installation
+
+## Step 1 - Install the Plugin
+
+In a chat, enter `/plugin install datadog@anthropic-plugin-directory`.
+
+<img width="854" height="218" alt="image" src="https://github.com/user-attachments/assets/1d2260cb-290d-40fd-8e2a-c409f6f107ad" />
+
+
